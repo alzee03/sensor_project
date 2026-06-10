@@ -1,0 +1,4 @@
+COMPONENT=SenderAppC
+TINYOS_ROOT_DIR?=../../..
+CFLAGS += -DCC2420_DEF_CHANNEL=26
+include $(TINYOS_ROOT_DIR)/Makefile.include

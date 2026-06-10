@@ -59,9 +59,9 @@ implementation
 {
   event void Boot.booted()
   {
-    call Timer0.startPeriodic( 250 );
-    call Timer1.startPeriodic( 500 );
-    call Timer2.startPeriodic( 1000 );
+    call Timer0.startPeriodic( 500 );
+    call Timer1.startPeriodic( 1000 );
+    call Timer2.startPeriodic( 2000 );
   }
 
   event void Timer0.fired()
